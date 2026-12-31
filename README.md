@@ -305,7 +305,7 @@ c_denom("√(8)/4")
 "√(2)/2"
 ```
 
-### `displist()` and `list2mat()` — Read long results
+### `displist()` and `list2mat()` — Display long results in lists as separate lines
 
 Use `displist()` in **Calculator**. It is the suite’s one program. It prints each item with `Disp` and has no return value.
 
