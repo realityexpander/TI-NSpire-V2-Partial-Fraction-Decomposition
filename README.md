@@ -8,6 +8,8 @@ This suite is designed for **Calculus 2 students**. Use `partfrac2` to check the
 
 ## Install in MyLib
 
+NOTE: Opening the document on the calculator can take up to 25 seconds! All the MathBox equations must be evaluated before the document is opened.
+
 The main `.tns` file contains the library, Notes examples, and a Calculator page. No separate source files are needed. To try the examples without installing the library, open the document and use its built-in pages.
 
 **For class, you only need [partfrac2_v12.tns](./partfrac2_v12.tns).** The separate [regression document](./testpartfrac2_v12.tns) and [developer test guide](./TESTS_DEV.md) are optional. Keeping the test document separate leaves 87 active MathBoxes in the main document, down from 315.
