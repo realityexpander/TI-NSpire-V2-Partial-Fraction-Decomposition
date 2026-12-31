@@ -1,4 +1,4 @@
-# Partial Fraction Decomposition Version 2 for the TI-Nspire CX II NON-CAS and CAS
+# Partial Fraction Decomposition Version 2 for the TI-Nspire CX II
 
 **Calculus 2 · Non-CAS & CAS · TI-BASIC · V12**
 
