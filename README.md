@@ -4,7 +4,7 @@
 
 This suite is designed for **Calculus 2 students**. Use `partfrac2` to check the algebra in a rational integral. You can see the required fractions **before** solving for the constants, check your own answer, or ask for a hint about the next integration step.
 
-[Download partfrac2_v12.tns](./partfrac2_v12.tns) · [Install in MyLib](#install-in-mylib) · [Worked example](#worked-example) · [Public tools](#public-tools) · [72 extra examples](#extra-practice) · [Errors and limits](#errors-and-limits) · [Developer reference](#developer-reference)
+[Download partfrac2.tns](./partfrac2.tns) · [Install in MyLib](#install-in-mylib) · [Worked example](#worked-example) · [Public tools](#public-tools) · [72 extra examples](#extra-practice) · [Errors and limits](#errors-and-limits) · [Developer reference](#developer-reference)
 
 ## Install in MyLib
 
@@ -12,11 +12,11 @@ NOTE: Opening the document on the calculator can take up to 25 seconds! All the 
 
 The main `.tns` file contains the library, Notes examples, and a Calculator page. No separate source files are needed. To try the examples without installing the library, open the document and use its built-in pages.
 
-**For class, you only need [partfrac2_v12.tns](./partfrac2_v12.tns).** The separate [regression document](./testpartfrac2_v12.tns) and [developer test guide](./TESTS_DEV.md) are optional. Keeping the test document separate leaves 87 active MathBoxes in the main document, down from 315.
+**For class, you only need [partfrac2.tns](./partfrac2.tns).** The separate [regression document](./testpartfrac2.tns) and [developer test guide](./TESTS_DEV.md) are optional. Keeping the test document separate leaves 87 active MathBoxes in the main document, down from 315.
 
 ### On the handheld
 
-1. Download `partfrac2_v12.tns`. Keep that versioned copy on your computer and rename the copy for the calculator to **`partfrac2.tns`**. If your computer hides file extensions, change only the base name.
+1. Download `partfrac2.tns`. 
 2. Connect the calculator by USB. Transfer the file using either method below.
    - **[TI-Nspire CX II Connect](https://nspireconnect.ti.com/nsc/)** — Choose **Connect to Calculator**, then **File Transfer → To Calculator → From Computer**. Select the file. On the handheld, choose **Go To** or open **Home → My Documents**. Highlight the transferred file, press **Ctrl+C**, select the **MyLib** folder, and press **Ctrl+V**.
    - **TI-Nspire Student Software** — In the Documents workspace, use **File → Save to Handheld** and select the connected handheld’s **MyLib** folder.
@@ -30,7 +30,7 @@ partfrac2\pfd_("1/(x^2-1)")
 "1/(2(x-1)) - 1/(2(x+1))"
 ```
 
-If the two fractions appear, the library is available outside the example document. You can also insert the public tools from **Catalog → Libraries → partfrac2**.
+If the two fractions appear, the library is available outside the example document. You can also insert the public tools from **Catalog → 6 User Library → partfrac2**.
 
 ### Short and long names
 
@@ -49,13 +49,13 @@ partfrac2\displist(partfrac2\pfdsteps("1/(x^2-1)"))
 
 To use the library on your computer, put `partfrac2.tns` in the TI-Nspire software’s configured **MyLib** folder and choose **Tools → Refresh Libraries**. The desktop and handheld maintain separate library copies.
 
-If the installation check fails, confirm the exact file name, location, and backslash. A file named `partfrac2_v12.tns` or `partfrac2(1).tns` will not provide the expected `partfrac2\` prefix.
+If the installation check fails, confirm the exact file name, location, and backslash. A file named `partfrac2.tns` or `partfrac2(1).tns` will not provide the expected `partfrac2\` prefix.
 
 TI documentation — [CX II Connect file transfers](https://education.ti.com/-/media/TI-Nspire_CXII_Connect_Guidebook_EN.pdf#page=9) · [Handheld document management](https://education.ti.com/-/media/TI-Nspire_CXII-HH_Guidebook_EN.pdf#page=53) · [TI-Nspire libraries and naming](https://education.ti.com/-/media/ti/education/files/resources/getting-started-on-ti-technology/ti-nspire-cx-ii/TI-Nspire_CX_Prem_TS_Guidebook_EN.pdf#page=543)
 
 ### Optional regression tests
 
-Install the main library first. Transfer `testpartfrac2_v12.tns` as `testpartfrac2.tns` to **My Documents**, outside **MyLib**. Open it only when testing the installed library. It contains 171 public checks and a Calculator example. With many more MathBoxes to evaluate, this document may take longer to open. See [TESTS_DEV.md](./TESTS_DEV.md) for the case numbers, expected results and coverage limits.
+Install the main library first. Transfer `testpartfrac2.tns` as `testpartfrac2.tns` to **My Documents**, outside **MyLib**. Open it only when testing the installed library. It contains 171 public checks and a Calculator example. With many more MathBoxes to evaluate, this document may take longer to open. See [TESTS_DEV.md](./TESTS_DEV.md) for the case numbers, expected results and coverage limits.
 
 ## Worked example
 
@@ -1950,7 +1950,7 @@ Private helpers assume valid data shapes unless they explicitly check them. For 
 - The library keeps all ten public tools and 69 private helpers unchanged.
 - The main document has **228 fewer MathBoxes**. All 72 displaced student examples are in [Extra practice](#extra-practice).
 - [TESTS_DEV.md](./TESTS_DEV.md) preserves the 156 developer cases moved off page 1.9 and identifies the 15 retained cases.
-- [testpartfrac2_v12.tns](./testpartfrac2_v12.tns) exercises the installed library through its public names.
+- [testpartfrac2.tns](./testpartfrac2.tns) exercises the installed library through its public names.
 
 ### V11 changes
 
