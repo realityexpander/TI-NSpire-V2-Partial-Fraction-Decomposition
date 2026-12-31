@@ -1,6 +1,6 @@
 # Partial Fraction Decomposition for the TI-Nspire CX II
 
-**Calculus 2 · Non-CAS · TI-BASIC · V12**
+**Calculus 2 · Non-CAS & CAS · TI-BASIC · V12**
 
 This suite is designed for **Calculus 2 students**. Use `partfrac2` to check the algebra in a rational integral. You can see the required fractions **before** solving for the constants, check your own answer, or ask for a hint about the next integration step.
 
